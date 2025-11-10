@@ -1,0 +1,45 @@
+build_lib(
+  LIBNAME arpmec
+  SOURCE_FILES
+    helper/arpmec-helper.cc
+    model/arpmec-adaptive-routing.cc
+    model/arpmec-clustering.cc
+    model/arpmec-dpd.cc
+    model/arpmec-id-cache.cc
+    model/arpmec-lqe.cc
+    model/arpmec-mec-gateway.cc
+    model/arpmec-mec-server.cc
+    model/arpmec-neighbor.cc
+    model/arpmec-packet.cc
+    model/arpmec-routing-protocol.cc
+    model/arpmec-rqueue.cc
+    model/arpmec-rtable.cc
+  HEADER_FILES
+    helper/arpmec-helper.h
+    model/arpmec-adaptive-routing.h
+    model/arpmec-clustering.h
+    model/arpmec-dpd.h
+    model/arpmec-id-cache.h
+    model/arpmec-lqe.h
+    model/arpmec-mec-gateway.h
+    model/arpmec-mec-server.h
+    model/arpmec-neighbor.h
+    model/arpmec-packet.h
+    model/arpmec-routing-protocol.h
+    model/arpmec-rqueue.h
+    model/arpmec-rtable.h
+  LIBRARIES_TO_LINK
+    ${libapplications}
+    ${libinternet-apps}
+    ${libwifi}
+    ${libnetanim}
+  TEST_SOURCES
+    test/arpmec-clustering-test-suite.cc
+    test/arpmec-id-cache-test-suite.cc
+    test/arpmec-lqe-test-suite.cc
+    test/arpmec-regression.cc
+    test/arpmec-test-suite.cc
+    test/loopback.cc
+    test/bug-772.cc
+    test/arpmec-packet-test-suite.cc
+)
